@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.Signin{
+    height: 100vh;
+    width: 100%;
+    border: 2px solid black;
+    /* background-image: url("https://i.pinimg.com/1200x/18/d0/7b/18d07b2c0491207ce1863fc62f83d063.jpg"); */
+    /* background-image: url("https://i.pinimg.com/1200x/e0/67/f0/e067f0d9366eb08673fb0b0648bde0e5.jpg"); */
+    /* background-image: url("https://i.pinimg.com/1200x/36/49/17/364917a8bc4abdfe92f7bfa4cda8cf30.jpg"); */
+    /* background-image: url("https://i.pinimg.com/1200x/f1/f4/ce/f1f4ce79e0c0ccfdbe0fa470d5dcfaa0.jpg"); */
+    background-image: url("https://i.pinimg.com/1200x/a0/d2/d7/a0d2d706c0d907f08e76fa69c241edaa.jpg");
+    /* background-image: url("https://i.pinimg.com/736x/da/4d/16/da4d169aae208eeeb30cf34e8a7dfc0a.jpg"); */
+    /* background-image: url("https://i.pinimg.com/1200x/1f/65/08/1f6508080ddc7670d23e9215d1ff542d.jpg"); */
+    background-size: 100% 100%;
+    /* background-size: cover; */
+}
+.Signin .si{
+    height: 100%;
+    width: 100%;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 70px;
+}
+.Signin .si .up{
+    height: 60%;
+    width: 25%;
+    /* border: 1px solid rgb(0, 0, 0); */
+    display: flex;
+    background-color: rgba(135, 135, 135, 0.094);
+    backdrop-filter: blur(5px);
+    /* background-color: transparent; */
+    border-radius: 20px;
+    /* color: rgba(255, 255, 255, 0.832); */
+    /* z-index: 1; */
+}
+.Signin .si .up .text{
+    height: 100%;
+    width: 100%;
+    /* border: 2px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    z-index: -1;
+}
+.Signin .si .up .text h1{
+    color: white;
+}
+.Signin .si .up .text form{
+    height: 50%;
+    width: 100%;
+    /* border: 2px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.Signin .si .up .text form input{ 
+    padding: 10px 15px;
+    width: 250px;
+    border: 1px solid #ccc;
+    /* border: 1px solid black; */
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+    background-color: transparent;
+    color: white;
+}
+.Signin .si .up .text form input::placeholder{
+    color: white;
+
+}
+.Signin .si .up .text form button{
+    padding: 10px 50px;
+    background: black;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.Signin .si .up .text .or{
+    height: 5%;
+    width: 100%;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 500;
+    color: white;
+}
+.Signin .si .up .text .ga{
+    height: 15%;
+    width: 90%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.Signin .si .up .text .ga h4{
+    width: 30%;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    padding: 10px 10px;
+    border-radius: 8px;
+    gap: 5px;
+    cursor: pointer;
+    color: white;
+}
+.Signin .si .up .text .ga h4:hover{
+    transition: 0.5s;
+    border: 2px solid black;
+    color: white;
+}
+.Signin .si .up .text .log{
+    height: 9%;
+    width: 100%;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Signin .si .up .text .log p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    font-weight: 600;
+    color: white;
+}
+.Signin .si .up .text .log p a{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.745);
+
+}
+.Signin .si .up .text .log p a:hover{
+    text-decoration: underline;
+}

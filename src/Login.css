@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.login{
+    height: 100vh;
+    width: 100%;
+    border: 2px solid black;
+    /* background-image: url("https://i.pinimg.com/1200x/18/d0/7b/18d07b2c0491207ce1863fc62f83d063.jpg"); */
+    /* background-image: url("https://i.pinimg.com/1200x/62/5e/b3/625eb39af23a411b3706b621a54f1773.jpg"); */
+    /* background-image: url("https://i.pinimg.com/1200x/2d/37/90/2d37905b7559a39e4841a396c226fa3e.jpg"); */
+    background-image: url("https://i.pinimg.com/1200x/32/7f/aa/327faa898abada989f98346460aa0fb6.jpg");
+    background-size: 100% 100%;
+    /* background-size: cover; */
+}
+.login .log{
+    height: 100%;
+    width: 100%;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 70px;
+}
+.login .log .up{
+    height: 62%;
+    width: 25%;
+    /* border: 1px solid rgb(0, 0, 0); */
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.185);
+    backdrop-filter: blur(2px);
+    /* background-color: transparent; */
+    border-radius: 20px;
+    /* color: rgba(255, 255, 255, 0.832); */
+    /* z-index: 1; */
+}
+.login .log .up .text{
+    height: 100%;
+    width: 100%;
+    /* border: 2px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    z-index: -1;
+    gap: 10;
+}
+.login .log .up .text h1{
+    color: white;
+    height: 10%;
+    /* border: 2px solid white; */
+}
+.login .log .up .text form{
+    height: 55%;
+    width: 100%;
+    /* border: 2px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.login .log .up .text form input{ 
+    padding: 10px 15px;
+    width: 250px;
+    border: 1px solid #ccc;
+    /* border: 1px solid black; */
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+    background-color: transparent;
+    color: white;
+}
+.login .log .up .text form input::placeholder{
+    color: white;
+
+}
+.login .log .up .text form button{
+    padding: 10px 50px;
+    background: black;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.login .log .up .text .or{
+    height: 5%;
+    width: 100%;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 500;
+    color: white;
+}
+.login .log .up .text .ga{
+    height: 10%;
+    width: 90%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.login .log .up .text .ga h4{
+    width: 30%;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    padding: 10px 10px;
+    border-radius: 8px;
+    gap: 5px;
+    cursor: pointer;
+    color: white;
+}
+.login .log .up .text .ga h4:hover{
+    transition: 0.5s;
+    border: 2px solid black;
+    color: white;
+}
+.login .log .up .text .log{
+    height: 13%;
+    width: 100%;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login .log .up .text .log p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    font-weight: 600;
+    color: white;
+}
+.login .log .up .text .log p a{
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.745);
+
+}
+.login .log .up .text .log p a:hover{
+    text-decoration: underline;
+}
